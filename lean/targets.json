@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "e84818da1985ccb98feeab9ee237f0179cef227506b79ea6bc0655de0f4e72f5",
-      "source": {
-        "revision": "f58f9616813283b34052841a118808f6a949dd99",
-        "path": "README.md",
-        "sha256": "5eb303272e41e2a283b17020e4fa054ea0c78a09a81384d4d11a7b4937b46b24",
-        "authors": [
-          "Paul Erdős"
-        ],
-        "locator": "Printed p. 249, Section IV, item 5, first question. Rényi PDF p. 29.",
-        "prior_credit": "Erdős credits J. Clunie with proving that for nonnegative coefficients the limit, when it exists, must be zero. Erdős’s 1982 survey separately credits J. Clunie and W. K. Hayman with constructing entire functions whose ordinary limit is positive."
-      },
       "reading": {
         "en": {
           "statement": "If $\\lim_{r\\to\\infty}m(r)/M(r)$ exists, must it equal $0$?",
@@ -35,7 +23,43 @@
           "title": "埃尔德什关于超越整函数最大项与最大模之比的零极限问题",
           "value": "证明可以确定这类函数的比值在收敛时唯一可能的极限。否证则可核验一个比值收敛到正值的超越整函数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Positive radii form a set in the real atTop filter. Each positive circle is nonempty and compact. The assumptions ensure the two maxima are positive there and the ratio is at most one by Cauchy's estimate.",
+        "correspondence": {
+          "conclusion": "Every ordinary real limit of the ratio must equal zero. Negating the proposition gives a convergent ratio with a nonzero limit, which is positive by the bounds on the ratio.",
+          "correspondence": "The frozen statements in both languages have the same scope and conditions. Global convergence and infinite support encode the stated function class, and the real atTop filter takes the eventual positive radii.",
+          "definitions": "The numerator ranges over the norms of all Taylor terms. The denominator ranges over the norms of the function values on the centered circle. Both suprema are attained at every positive radius.",
+          "hypotheses": "The function is the sum of its complex power series at every point. Arbitrarily late nonzero coefficients are equivalent to the entire function being transcendental.",
+          "reviewer": "site-review-s-TWgSlb4hsJSLM9avPeIkvnNDBGLeCfw46k7-ZTZhE",
+          "scope": "The registered question concerns ordinary convergence for arbitrary complex coefficients. The original sentence that follows credits Clunie for the nonnegative-coefficient special case. The following lower-limit extremum and IV.6 path questions are separate problems.",
+          "source_statement": "Paul Erdős, Some unsolved problems, 1961, printed page 249, Section IV, item 5, first question. The question asks whether the maximum-term to maximum-modulus ratio must have limit zero whenever the ordinary limit exists."
+        },
+        "dependencies": "The text-level correspondence uses global power-series convergence, Taylor uniqueness, compactness of circles, Cauchy's coefficient estimate, and ordinary real convergence.",
+        "domains": "Natural Taylor indices start at zero. Coefficients, arguments and function values are complex. The radius and limit are real.",
+        "evidence": {
+          "audit_sha256": "9875ac373e76e1478ac724d75a09fcab1d2a57f64082534a46f805274119fa34",
+          "owner_pull_request": 1,
+          "proposal_sha256": "94272dab3c6650e2dfa792d4d2feef0159c5f5e4962e4afc6264856e9d0149a6"
+        },
+        "nonvacuity": "The complex exponential satisfies the function hypotheses, and its maximum term divided by its maximum modulus tends to zero by Stirling's formula.",
+        "preparer": "site-publication-f58f9616813283b34052841a118808f6a949dd99",
+        "reviewer": "site-review-s-TWgSlb4hsJSLM9avPeIkvnNDBGLeCfw46k7-ZTZhE",
+        "source_sha256": "5eb303272e41e2a283b17020e4fa054ea0c78a09a81384d4d11a7b4937b46b24",
+        "target_digest": "e84818da1985ccb98feeab9ee237f0179cef227506b79ea6bc0655de0f4e72f5"
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 249, Section IV, item 5, first question. Rényi PDF p. 29.",
+        "path": "README.md",
+        "prior_credit": "Erdős credits J. Clunie with proving that for nonnegative coefficients the limit, when it exists, must be zero. Erdős’s 1982 survey separately credits J. Clunie and W. K. Hayman with constructing entire functions whose ordinary limit is positive.",
+        "revision": "f58f9616813283b34052841a118808f6a949dd99",
+        "sha256": "5eb303272e41e2a283b17020e4fa054ea0c78a09a81384d4d11a7b4937b46b24"
+      },
+      "state": "ready",
+      "target_digest": "e84818da1985ccb98feeab9ee237f0179cef227506b79ea6bc0655de0f4e72f5"
     }
   }
 }
