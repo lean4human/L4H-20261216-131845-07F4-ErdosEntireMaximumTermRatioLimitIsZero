@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-131845-07F4-ErdosEntireMaximumTermRatioLimitIsZero",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e84818da1985ccb98feeab9ee237f0179cef227506b79ea6bc0655de0f4e72f5",
+      "source": {
+        "revision": "2a583c24d0c592517a49d7225c1eb0119ffc804b",
+        "path": "README.md",
+        "sha256": "d5a8c31c1fc450967154da2e01e7d154beb143db8e0a6e4eb7f7a81091c07a49",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 249, Section IV, item 5, first question. Rényi PDF p. 29.",
+        "prior_credit": "Erdős credits J. Clunie with proving that for nonnegative coefficients the limit, when it exists, must be zero. Erdős’s 1982 survey separately credits J. Clunie and W. K. Hayman with constructing entire functions whose ordinary limit is positive."
+      },
+      "reading": {
+        "en": {
+          "statement": "If $\\lim_{r\\to\\infty}m(r)/M(r)$ exists, must it equal $0$?",
+          "title": "Erdős’s question on a zero limit for the maximum-term ratio of a transcendental entire function",
+          "value": "A proof would determine the only possible value of a convergent ratio in this class. A refutation would certify a transcendental entire function whose ratio converges to a positive value."
+        },
+        "zh": {
+          "statement": "若 $\\lim_{r\\to\\infty}m(r)/M(r)$ 存在，它是否必为 $0$？",
+          "title": "埃尔德什关于超越整函数最大项与最大模之比的零极限问题",
+          "value": "证明可以确定这类函数的比值在收敛时唯一可能的极限。否证则可核验一个比值收敛到正值的超越整函数。"
+        }
+      }
+    }
+  }
 }
