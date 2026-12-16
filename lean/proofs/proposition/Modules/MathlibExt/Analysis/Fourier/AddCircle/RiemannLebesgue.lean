@@ -41,7 +41,7 @@ The archived `v1/Atlas/IntroductionToFunctionalAnalysis/code/FourierSeries.lean`
 and its Theorem (Fejér) target in `targets.yaml` and `report.json` concern
 uniform convergence of Cesàro–Fourier means for continuous periodic
 functions. That archive provides related context only; the results and
-`L¹` density proof here are not imported from the Fejér target.
+`L¹` density proof here are developed independently of the Fejér target.
 
 Mathlib's `tendsto_integral_exp_inner_smul_cocompact` and
 `Real.zero_at_infty_fourier` concern Fourier transforms on real vector
