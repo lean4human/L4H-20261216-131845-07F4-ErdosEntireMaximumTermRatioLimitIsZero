@@ -1,3 +1,22 @@
+# Erdős’s question on a zero limit for the maximum-term ratio of a transcendental entire function
+
+## Original statement
+
+If $\lim_{r\to\infty}m(r)/M(r)$ exists, must it equal $0$?
+
+## Source or original work
+
+Paul Erdős, Some unsolved problems (1961), p. 249, Section IV, item 5, first question.
+
+## Definitions and assumptions
+
+Let $f(z)=\sum_{n=0}^{\infty}a_nz^n$ be a transcendental entire function with complex coefficients $a_n$. For $r>0$, write
+$$
+m(r)=\max_{n\geq 0}|a_n|r^n,\qquad M(r)=\max_{|z|=r}|f(z)|.
+$$
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
