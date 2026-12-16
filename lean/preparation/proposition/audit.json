@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The natural index set starts at zero. Arbitrarily late nonzero coefficients exclude every polynomial, including the zero function.",
+      "clause": "entire-series-en",
+      "conclusion": "These hypotheses recover exactly the class quantified over by the conditional zero-limit question.",
+      "definitions": "HasSum identifies the function with its power series. Unbounded support of the Taylor coefficients characterizes the transcendental entire case.",
+      "dependencies": "The equivalence uses analytic convergence of power series inside their radius of convergence and uniqueness of the Taylor coefficients of an entire function.",
+      "hypotheses": "Convergence at each complex point gives an infinite radius of convergence. The support condition admits arbitrary complex coefficients.",
+      "nonvacuity": "The complex exponential belongs to the class. Its Taylor coefficients are nonzero at every index and its Taylor series converges throughout the plane.",
+      "quantifiers": "The declaration ranges over every complex coefficient sequence and function. Summation holds at every complex point, and the support condition holds beyond every natural cutoff.",
+      "scope_and_credit": "The English wording makes the transcendental scope explicit. Erdős's adjacent strict bound and his 1982 restatement substantiate that reading of the 1961 wording.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The natural index set starts at zero. Arbitrarily late nonzero coefficients exclude every polynomial, including the zero function.",
+      "clause": "entire-series-zh",
+      "conclusion": "These hypotheses recover exactly the class quantified over by the conditional zero-limit question.",
+      "definitions": "HasSum identifies the function with its power series. Unbounded support of the Taylor coefficients characterizes the transcendental entire case.",
+      "dependencies": "The equivalence uses analytic convergence of power series inside their radius of convergence and uniqueness of the Taylor coefficients of an entire function.",
+      "hypotheses": "Convergence at each complex point gives an infinite radius of convergence. The support condition admits arbitrary complex coefficients.",
+      "nonvacuity": "The complex exponential belongs to the class. Its Taylor coefficients are nonzero at every index and its Taylor series converges throughout the plane.",
+      "quantifiers": "The declaration ranges over every complex coefficient sequence and function. Summation holds at every complex point, and the support condition holds beyond every natural cutoff.",
+      "scope_and_credit": "中文的“超越整函数”和“系数为复数”对应英文的适用范围。1961 年同项的严格上界和 1982 年明确排除多项式的重述共同支持该范围。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero coefficients contribute zero. One nonzero coefficient gives a positive term, so the null tail leaves a maximum attained within a finite initial segment.",
+      "clause": "maximum-term",
+      "conclusion": "The supremum is the maximum term in Erdős's notation and is the numerator of the frozen ratio.",
+      "definitions": "At a positive real radius the term norm equals the product of the complex coefficient norm and the radius raised to the natural index.",
+      "dependencies": "Attainment follows from convergence of the terms to zero and one strictly positive term. No additional condition on coefficient signs is needed.",
+      "hypotheses": "The power series converges at the positive real point of that radius, so its individual terms tend to zero.",
+      "nonvacuity": "The index set includes zero and the unbounded support hypothesis yields a strictly positive term at each positive radius.",
+      "quantifiers": "At every positive radius the supremum ranges over all natural indices, including the constant term at index zero.",
+      "scope_and_credit": "This is the maximum term defined by Paul Erdős on page 249. Clunie's coefficient sign restriction belongs to the subsequent special-case result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a positive radius the circle is nonempty and compact. Cauchy's estimate with a nonzero coefficient gives a strictly positive maximum modulus.",
+      "clause": "maximum-modulus",
+      "conclusion": "The supremum equals the attained maximum modulus on each positive circle and supplies the denominator of the frozen ratio.",
+      "definitions": "The indexed supremum of output norms is the maximum modulus of the function on that circle.",
+      "dependencies": "The extreme-value theorem on the compact circle gives attainment, and Cauchy's coefficient bound gives positivity.",
+      "hypotheses": "The globally convergent power series defines a continuous entire function, so its modulus is continuous on every circle.",
+      "nonvacuity": "The complex point given by the positive real radius lies on the circle, and every admissible function has a nonzero Taylor coefficient.",
+      "quantifiers": "The subtype indexes every complex point whose norm equals the given real radius, which is the whole centered circle.",
+      "scope_and_credit": "The maximum modulus is defined in IV.5 as part of the ratio. The later IV.6 path comparison addresses growth along an escaping curve.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Every sufficiently large real radius is positive. The denominator is positive there and Cauchy's coefficient estimate bounds the ratio by one.",
+      "clause": "conditional-limit-en",
+      "conclusion": "The final equality L = 0 captures the exact question whether an existing ordinary limit is necessarily zero.",
+      "definitions": "Tendsto from the real atTop filter to nhds L is ordinary convergence along the entire positive tail of radii.",
+      "dependencies": "This correspondence uses attainment of both suprema on positive radii and the usual real filter characterization of an ordinary limit.",
+      "hypotheses": "The global series and unbounded support hypotheses apply to the ratio. Its convergence to L is the antecedent of the final implication.",
+      "nonvacuity": "For the complex exponential the ratio is the largest Poisson mass of mean r, which tends to zero by Stirling's formula. The convergence premise is therefore attainable.",
+      "quantifiers": "For every admissible coefficient sequence and function, each real number L that is a limit of the ratio is forced to equal zero.",
+      "scope_and_credit": "The clause is the first question in IV.5. The separate lower-limit extremum and Clunie's nonnegative-coefficient result have their own scopes.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Every sufficiently large real radius is positive. The denominator is positive there and Cauchy's coefficient estimate bounds the ratio by one.",
+      "clause": "conditional-limit-zh",
+      "conclusion": "The final equality L = 0 captures the exact question whether an existing ordinary limit is necessarily zero.",
+      "definitions": "Tendsto from the real atTop filter to nhds L is ordinary convergence along the entire positive tail of radii.",
+      "dependencies": "This correspondence uses attainment of both suprema on positive radii and the usual real filter characterization of an ordinary limit.",
+      "hypotheses": "The global series and unbounded support hypotheses apply to the ratio. Its convergence to L is the antecedent of the final implication.",
+      "nonvacuity": "For the complex exponential the ratio is the largest Poisson mass of mean r, which tends to zero by Stirling's formula. The convergence premise is therefore attainable.",
+      "quantifiers": "For every admissible coefficient sequence and function, each real number L that is a limit of the ratio is forced to equal zero.",
+      "scope_and_credit": "中文的“若……存在，它是否必为零”保留原问的条件。1982 年的回顾将具有正普通极限的反例归功于 Clunie 与 Hayman。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "94272dab3c6650e2dfa792d4d2feef0159c5f5e4962e4afc6264856e9d0149a6",
+  "repository": "lean4human/L4H-20261216-131845-07F4-ErdosEntireMaximumTermRatioLimitIsZero",
+  "reviewer_operation": "site-review-s-TWgSlb4hsJSLM9avPeIkvnNDBGLeCfw46k7-ZTZhE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The 1961 first question is whether an existing ordinary limit of the ratio must be zero. The printed wording says entire function. A nonzero polynomial has ratio tending to one by dominance of its leading term, and the adjacent lower-limit question states a strict upper bound below one. Erdős's 1982 restatement on printed page 73 explicitly excludes polynomials and confirms the intended class. The frozen target states the whole conditional question in this class. Its negation is a single admissible function with an ordinary limit greater than zero. Clunie's special case appears in the original note. The later attributions concern counterexamples in the full class.",
+  "source_digest": "5eb303272e41e2a283b17020e4fa054ea0c78a09a81384d4d11a7b4937b46b24",
+  "target_id": "proposition"
+}

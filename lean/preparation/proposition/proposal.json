@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let $f(z)=\\sum_{n=0}^{\\infty}a_nz^n$ be a transcendental entire function with complex coefficients $a_n$. For $r>0$, write",
+      "id": "entire-series-en",
+      "lean_fragment": "∀ (a : ℕ → ℂ) (f : ℂ → ℂ),\n    (∀ z : ℂ, HasSum (fun n : ℕ => a n * z ^ n) (f z)) →\n    (∀ N : ℕ, ∃ n : ℕ, N < n ∧ a n ≠ 0) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "设 $f(z)=\\sum_{n=0}^{\\infty}a_nz^n$ 为超越整函数，系数 $a_n$ 为复数。对 $r>0$，记",
+      "id": "entire-series-zh",
+      "lean_fragment": "∀ (a : ℕ → ℂ) (f : ℂ → ℂ),\n    (∀ z : ℂ, HasSum (fun n : ℕ => a n * z ^ n) (f z)) →\n    (∀ N : ℕ, ∃ n : ℕ, N < n ∧ a n ≠ 0) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "m(r)=\\max_{n\\geq 0}|a_n|r^n",
+      "id": "maximum-term",
+      "lean_fragment": "noncomputable def erdosMaximumTerm (a : ℕ → ℂ) (r : ℝ) : ℝ :=\n  ⨆ n : ℕ, ‖a n‖ * r ^ n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "M(r)=\\max_{|z|=r}|f(z)|",
+      "id": "maximum-modulus",
+      "lean_fragment": "noncomputable def erdosMaximumModulus (f : ℂ → ℂ) (r : ℝ) : ℝ :=\n  ⨆ z : {z : ℂ // ‖z‖ = r}, ‖f z.val‖",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "If $\\lim_{r\\to\\infty}m(r)/M(r)$ exists, must it equal $0$?",
+      "id": "conditional-limit-en",
+      "lean_fragment": "∀ L : ℝ,\n      Filter.Tendsto\n        (fun r : ℝ => erdosMaximumTerm a r / erdosMaximumModulus f r)\n        Filter.atTop (nhds L) →\n      L = 0",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "若 $\\lim_{r\\to\\infty}m(r)/M(r)$ 存在，它是否必为 $0$？",
+      "id": "conditional-limit-zh",
+      "lean_fragment": "∀ L : ℝ,\n      Filter.Tendsto\n        (fun r : ℝ => erdosMaximumTerm a r / erdosMaximumModulus f r)\n        Filter.atTop (nhds L) →\n      L = 0",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-f58f9616813283b34052841a118808f6a949dd99",
+  "reading": {
+    "en": {
+      "contribution": "The frozen Lean target states the conditional zero-limit question for complex coefficients. A Lean refutation would establish the existence of a transcendental entire function whose ratio has a positive ordinary limit.",
+      "credit": "Paul Erdős asked the question in 1961 and credited J. Clunie with the nonnegative-coefficient case. In 1982 Erdős credited J. Clunie and W. K. Hayman with examples whose ratio has a positive ordinary limit.",
+      "motivation": "The maximum term measures the largest individual contribution of the Taylor series at a given radius. Comparing it with the maximum modulus asks whether that contribution can remain a positive fraction in an ordinary limit.",
+      "statement": "If $\\lim_{r\\to\\infty}m(r)/M(r)$ exists, must it equal $0$?",
+      "title": "Erdős’s question on a zero limit for the maximum-term ratio of a transcendental entire function"
+    },
+    "zh": {
+      "contribution": "冻结的 Lean 命题刻画复系数情形下的条件零极限问题。若在 Lean 中否证该命题，就能确认存在比值收敛到正值的超越整函数。",
+      "credit": "保罗·埃尔德什在 1961 年提出这一问，并将非负系数特例归功于 J. Clunie。1982 年，他将比值具有正的普通极限的反例归功于 J. Clunie 和 W. K. Hayman。",
+      "motivation": "最大项衡量给定半径处泰勒级数单项贡献的最大值。原问把它和同一圆周上的最大模比较，询问比值收敛时单项贡献能否保持正的比例。",
+      "statement": "若 $\\lim_{r\\to\\infty}m(r)/M(r)$ 存在，它是否必为 $0$？",
+      "title": "埃尔德什关于超越整函数最大项与最大模之比的零极限问题"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-131845-07F4-ErdosEntireMaximumTermRatioLimitIsZero",
+  "review_scope": {
+    "boundary_cases": "Positive radii form a set in the real atTop filter. Each positive circle is nonempty and compact. The assumptions ensure the two maxima are positive there and the ratio is at most one by Cauchy's estimate.",
+    "correspondence": {
+      "conclusion": "Every ordinary real limit of the ratio must equal zero. Negating the proposition gives a convergent ratio with a nonzero limit, which is positive by the bounds on the ratio.",
+      "correspondence": "The frozen statements in both languages have the same scope and conditions. Global convergence and infinite support encode the stated function class, and the real atTop filter takes the eventual positive radii.",
+      "definitions": "The numerator ranges over the norms of all Taylor terms. The denominator ranges over the norms of the function values on the centered circle. Both suprema are attained at every positive radius.",
+      "hypotheses": "The function is the sum of its complex power series at every point. Arbitrarily late nonzero coefficients are equivalent to the entire function being transcendental.",
+      "reviewer": "site-review-s-TWgSlb4hsJSLM9avPeIkvnNDBGLeCfw46k7-ZTZhE",
+      "scope": "The registered question concerns ordinary convergence for arbitrary complex coefficients. The original sentence that follows credits Clunie for the nonnegative-coefficient special case. The following lower-limit extremum and IV.6 path questions are separate problems.",
+      "source_statement": "Paul Erdős, Some unsolved problems, 1961, printed page 249, Section IV, item 5, first question. The question asks whether the maximum-term to maximum-modulus ratio must have limit zero whenever the ordinary limit exists."
+    },
+    "dependencies": "The text-level correspondence uses global power-series convergence, Taylor uniqueness, compactness of circles, Cauchy's coefficient estimate, and ordinary real convergence.",
+    "domains": "Natural Taylor indices start at zero. Coefficients, arguments and function values are complex. The radius and limit are real.",
+    "nonvacuity": "The complex exponential satisfies the function hypotheses, and its maximum term divided by its maximum modulus tends to zero by Stirling's formula.",
+    "preparer": "site-publication-f58f9616813283b34052841a118808f6a949dd99",
+    "reviewer": "site-review-s-TWgSlb4hsJSLM9avPeIkvnNDBGLeCfw46k7-ZTZhE",
+    "source_sha256": "5eb303272e41e2a283b17020e4fa054ea0c78a09a81384d4d11a7b4937b46b24",
+    "target_digest": "e84818da1985ccb98feeab9ee237f0179cef227506b79ea6bc0655de0f4e72f5"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Paul Erdős"
+    ],
+    "locator": "Printed p. 249, Section IV, item 5, first question. Rényi PDF p. 29.",
+    "path": "README.md",
+    "prior_credit": "Erdős credits J. Clunie with proving that for nonnegative coefficients the limit, when it exists, must be zero. Erdős’s 1982 survey separately credits J. Clunie and W. K. Hayman with constructing entire functions whose ordinary limit is positive.",
+    "revision": "f58f9616813283b34052841a118808f6a949dd99",
+    "sha256": "5eb303272e41e2a283b17020e4fa054ea0c78a09a81384d4d11a7b4937b46b24"
+  },
+  "source_digest": "5eb303272e41e2a283b17020e4fa054ea0c78a09a81384d4d11a7b4937b46b24",
+  "sources": {
+    "README.md": {
+      "sha256": "5eb303272e41e2a283b17020e4fa054ea0c78a09a81384d4d11a7b4937b46b24"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nnoncomputable def erdosMaximumTerm (a : ℕ → ℂ) (r : ℝ) : ℝ :=\n  ⨆ n : ℕ, ‖a n‖ * r ^ n\n\nnoncomputable def erdosMaximumModulus (f : ℂ → ℂ) (r : ℝ) : ℝ :=\n  ⨆ z : {z : ℂ // ‖z‖ = r}, ‖f z.val‖\n\n/-- Erdős, Some unsolved problems, Section IV, item 5, first question. -/\ndef wishpool_target_prop : Prop :=\n  ∀ (a : ℕ → ℂ) (f : ℂ → ℂ),\n    (∀ z : ℂ, HasSum (fun n : ℕ => a n * z ^ n) (f z)) →\n    (∀ N : ℕ, ∃ n : ℕ, N < n ∧ a n ≠ 0) →\n    ∀ L : ℝ,\n      Filter.Tendsto\n        (fun r : ℝ => erdosMaximumTerm a r / erdosMaximumModulus f r)\n        Filter.atTop (nhds L) →\n      L = 0\n",
+    "state": "preparing",
+    "target_digest": "e84818da1985ccb98feeab9ee237f0179cef227506b79ea6bc0655de0f4e72f5"
+  },
+  "target_id": "proposition"
+}
